@@ -1,10 +1,8 @@
 class Perch < Formula
   desc "Terminal dashboard for Git repositories, worktrees, and live diffs"
   homepage "https://github.com/abstractivemachines/perch"
-  # Pin a source snapshot until Perch publishes versioned releases.
-  url "https://github.com/abstractivemachines/perch/archive/1e242bea6d304f3761613efb277f02483a0a4401.tar.gz"
-  version "0.0.0-20261203"
-  sha256 "45ea0576357d5067b8de72a28c2f8cf6920d4442a556a13b452a459f8529743b"
+  url "https://github.com/abstractivemachines/perch/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "c487fb173a49a8a9884dc7cb4c161a8936b599d9fd99322934cf5df7fc1738dd"
   license "MIT"
 
   depends_on "go" => :build
@@ -15,6 +13,8 @@ class Perch < Formula
   end
 
   test do
+    assert_equal "perch #{version}\n", shell_output("#{bin}/perch --version")
+
     ENV["XDG_CACHE_HOME"] = testpath/"cache"
     ENV["XDG_STATE_HOME"] = testpath/"state"
     system "git", "init", "-b", "main", testpath/"repo"

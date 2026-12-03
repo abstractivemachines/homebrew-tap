@@ -19,7 +19,7 @@ brew install abstractivemachines/tap/perch
 perch
 ```
 
-Homebrew installs Go to build Perch and Git to run it. The formula currently pins a source snapshot; it will move to tagged releases when they are available.
+Homebrew builds Perch from tagged releases and installs Go to build it and Git to run it. Check the installed version with `perch --version`.
 
 ### ToskaStore
 
