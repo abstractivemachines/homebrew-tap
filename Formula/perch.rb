@@ -1,8 +1,8 @@
 class Perch < Formula
   desc "Terminal dashboard for Git repositories, worktrees, and live diffs"
   homepage "https://github.com/abstractivemachines/perch"
-  url "https://github.com/abstractivemachines/perch/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "e7be13a62b037fb47c72ea8f67ae0eae6d9ac06711ed0c7b55ade9853e755981"
+  url "https://github.com/abstractivemachines/perch/archive/refs/tags/v0.1.4.tar.gz"
+  sha256 "53b8e4fd0c88ed7a8df5f61046aa6b58eaa6e615de0f1fc04217472ab68f7069"
   license "MIT"
 
   depends_on "go" => :build
